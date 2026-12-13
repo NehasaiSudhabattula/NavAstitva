@@ -11,4 +11,4 @@ NavAstitva is a collaborative project focused on helping rural and informal skil
 The project uses a React/TypeScript frontend and a Python/FastAPI backend, with local database support and Docker-based startup options.
 
 ## Collaboration and source
-This project was built collaboratively with [RagaVyshnaviM](https://github.com/RagaVyshnaviM). This repository is a portfolio landing page; the canonical source code, setup instructions, and project documentation are in the [original NavAstitva repository](https://github.com/RagaVyshnaviM/NavAstitva).
+This project was built collaboratively with [RagaVyshnaviM](https://github.com/RagaVyshnaviM). This repository is a portfolio landing page; the canonical source code, setup instructions, and project documentation are in the [NavAstitva Repository](https://github.com/RagaVyshnaviM/NavAstitva).
